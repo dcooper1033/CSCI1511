@@ -1,1 +1,12 @@
-test
+"""
+Camping trip items
+D'Mauruye Cooper
+Purpose is to gather a list of items for a camping trip
+9/11/25
+"""
+
+list = ["tent", "tent poles", "flashlight", "water", "match", "sleeping bag","first aid kit","batteries","axe","clothing"]
+print(f'The length of the current list is {len(list)}.\n')
+
+list.sort() 
+print(f'The sorted list is {list}.\n')
